@@ -5,6 +5,7 @@ rec {
 
   concerto = pkgs.callPackage ./concerto { };
   chuffed = pkgs.callPackage ./chuffed { };
+  cooja-ng = pkgs.callPackage ./cooja-ng { };
 
   darshan-perl = pkgs.callPackage ./darshan-perl { };
   darshan-runtime = pkgs.callPackage ./darshan-runtime { inherit darshan-perl; };
@@ -66,5 +67,7 @@ rec {
   umka = pkgs.callPackage ./umka { };
 
   vanidl = pkgs.callPackage ./vanidl { };
+
+  zimit = pkgs.callPackage ./zimit { };
 }
 

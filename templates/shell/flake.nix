@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/25.11";
+    nixpkgs.url = "github:nixos/nixpkgs/26.11";
   };
 
   nixConfig.bash-prompt = "(\\u@\\h) \\w [dev]\$ ";
